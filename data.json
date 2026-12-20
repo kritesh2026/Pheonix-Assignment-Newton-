@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Households separating general waste",
+    "category": "Waste separation",
+    "value": "55.2%",
+    "numericValue": 55.2,
+    "unit": "percent",
+    "location": "Kirtipur",
+    "qualifier": "reported percentage"
+  },
+  {
+    "id": 2,
+    "name": "Households separating kitchen waste",
+    "category": "Waste separation",
+    "value": "54.0%",
+    "numericValue": 54.0,
+    "unit": "percent",
+    "location": "Kirtipur",
+    "qualifier": "reported percentage"
+  },
+  {
+    "id": 3,
+    "name": "Households separating recyclable waste",
+    "category": "Waste separation",
+    "value": "49.5%",
+    "numericValue": 49.5,
+    "unit": "percent",
+    "location": "Kirtipur",
+    "qualifier": "reported percentage"
+  },
+  {
+    "id": 4,
+    "name": "Organic waste composition",
+    "category": "Waste composition",
+    "value": "28.02%",
+    "numericValue": 28.02,
+    "unit": "percent",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "reported percentage"
+  },
+  {
+    "id": 5,
+    "name": "Paper waste composition",
+    "category": "Waste composition",
+    "value": "22.67%",
+    "numericValue": 22.67,
+    "unit": "percent",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "reported percentage"
+  },
+  {
+    "id": 6,
+    "name": "Plastic waste composition",
+    "category": "Waste composition",
+    "value": "18.95%",
+    "numericValue": 18.95,
+    "unit": "percent",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "reported percentage"
+  },
+  {
+    "id": 7,
+    "name": "Metal waste composition",
+    "category": "Waste composition",
+    "value": "10.84%",
+    "numericValue": 10.84,
+    "unit": "percent",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "reported percentage"
+  },
+  {
+    "id": 8,
+    "name": "Other waste composition",
+    "category": "Waste composition",
+    "value": "19.52%",
+    "numericValue": 19.52,
+    "unit": "percent",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "reported percentage"
+  },
+  {
+    "id": 9,
+    "name": "Households selling non-degradable waste to informal collectors",
+    "category": "Collection and reuse",
+    "value": "Over 90%",
+    "numericValue": 90,
+    "unit": "percent",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "more than"
+  },
+  {
+    "id": 10,
+    "name": "Average daily waste per person",
+    "category": "Waste generation",
+    "value": "402.7 grams/day",
+    "numericValue": 402.7,
+    "unit": "grams per day",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "reported average"
+  },
+  {
+    "id": 11,
+    "name": "Average daily waste per household",
+    "category": "Waste generation",
+    "value": "1.599 kg/day",
+    "numericValue": 1.599,
+    "unit": "kg per day",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "reported average"
+  },
+  {
+    "id": 12,
+    "name": "Reduction in per-person waste per additional family member",
+    "category": "Waste generation",
+    "value": "111 grams/day",
+    "numericValue": 111,
+    "unit": "grams per day",
+    "location": "Ward 31, Shantinagar",
+    "qualifier": "reported reduction"
+  },
+  {
+    "id": 13,
+    "name": "Households separating general waste",
+    "category": "Household counts",
+    "value": "222 households",
+    "numericValue": 222,
+    "unit": "households",
+    "location": "Kirtipur",
+    "qualifier": "reported count"
+  },
+  {
+    "id": 14,
+    "name": "Households separating kitchen waste",
+    "category": "Household counts",
+    "value": "217 households",
+    "numericValue": 217,
+    "unit": "households",
+    "location": "Kirtipur",
+    "qualifier": "reported count"
+  },
+  {
+    "id": 15,
+    "name": "Households separating recyclable waste",
+    "category": "Household counts",
+    "value": "199 households",
+    "numericValue": 199,
+    "unit": "households",
+    "location": "Kirtipur",
+    "qualifier": "reported count"
+  }
+]

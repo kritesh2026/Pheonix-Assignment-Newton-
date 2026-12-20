@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A community snapshot of household waste separation and waste composition in Kirtipur and Ward 31, Shantinagar.">
+  <title>Waste Wise | Community Waste Data</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Waste Wise home">Waste<span>Wise</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">The issue</a>
+        <a href="#records">Local data</a>
+        <a href="#report">Add an update</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">COMMUNITY DATA PROJECT · NEPAL</p>
+        <h1 id="page-title">Small waste habits. A cleaner community.</h1>
+        <p>Explore collected figures on household waste separation, waste composition and daily waste generation in Kirtipur and Ward 31, Shantinagar.</p>
+        <a class="primary-link" href="#records">Explore the data <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of three sorted waste containers">
+        <div class="bin bin-green"><span>ORGANIC</span><b>♻</b></div>
+        <div class="bin bin-blue"><span>RECYCLABLE</span><b>↻</b></div>
+        <div class="bin bin-orange"><span>OTHER</span><b>＋</b></div>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">WHY THIS MATTERS</p>
+        <h2 id="about-title">Waste is a local issue with everyday solutions.</h2>
+      </div>
+      <div class="about-copy">
+        <p>This project connects with <strong>UN Sustainable Development Goal 11: Sustainable Cities and Communities</strong>, especially the aim of reducing the environmental impact of cities through better waste management. Mixed household waste is harder to reuse, recycle or compost. Separating it at home can help keep useful materials in circulation and reduce the amount sent for disposal.</p>
+        <p>The collected figures shown here report that <strong>55.2%</strong> of households in Kirtipur separate general waste. The figures also show that organic material makes up <strong>28.02%</strong> of the reported waste composition in Ward 31, Shantinagar. These local numbers help show why sorting and practical collection systems matter. They are user-supplied project data; consult <a href="sources.md">sources.md</a> for the available provenance notes.</p>
+      </div>
+    </section>
+
+    <section class="data-section section-wrap" id="records" aria-labelledby="records-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COMMUNITY SNAPSHOT</p>
+          <h2 id="records-title">Explore the records</h2>
+          <p class="muted">Search, filter and sort the collected figures. Use the star to save a favourite.</p>
+        </div>
+        <div class="summary-panel" aria-live="polite">
+          <span class="summary-label">CURRENT VIEW</span>
+          <strong id="summary-count">Loading records…</strong>
+          <span id="summary-detail">Summary will appear here.</span>
+        </div>
+      </div>
+
+      <div class="controls" aria-label="Record controls">
+        <div class="control-field search-field">
+          <label for="search-input">Search records</label>
+          <input id="search-input" type="search" placeholder="Try “plastic” or “Kirtipur”">
+        </div>
+        <div class="control-field">
+          <label for="category-filter">Category</label>
+          <select id="category-filter">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+        <div class="control-field">
+          <label for="sort-select">Sort by value</label>
+          <select id="sort-select">
+            <option value="default">Original order</option>
+            <option value="ascending">Lowest number first</option>
+            <option value="descending">Highest number first</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-line">
+        <p id="results-label">Loading…</p>
+        <button class="text-button" id="show-all" type="button">Clear filters</button>
+      </div>
+      <div id="records-grid" class="records-grid" aria-live="polite" aria-busy="true">
+        <p class="loading-message">Loading the community data…</p>
+      </div>
+      <p id="load-error" class="error-banner" role="alert" hidden>We couldn’t load data.json. Run this site through a local web server or open the published GitHub Pages URL, then refresh.</p>
+    </section>
+
+    <section class="report-section" id="report" aria-labelledby="report-title">
+      <div class="section-wrap report-inner">
+        <div>
+          <p class="eyebrow">HELP KEEP IT CURRENT</p>
+          <h2 id="report-title">Report a new place or update</h2>
+          <p class="muted">Add a record to this browser’s saved list. New entries are stored locally and do not change the original data.json file.</p>
+        </div>
+        <form id="report-form" novalidate>
+          <div class="form-grid">
+            <div class="control-field full">
+              <label for="record-name">Record name <span aria-hidden="true">*</span></label>
+              <input id="record-name" name="name" type="text" required maxlength="100" placeholder="e.g. Households composting food scraps">
+              <small class="field-error" id="name-error"></small>
+            </div>
+            <div class="control-field">
+              <label for="record-category">Category <span aria-hidden="true">*</span></label>
+              <select id="record-category" name="category" required>
+                <option value="">Choose a category</option>
+                <option>Waste separation</option>
+                <option>Waste composition</option>
+                <option>Collection and reuse</option>
+                <option>Waste generation</option>
+                <option>Household counts</option>
+                <option>Other</option>
+              </select>
+              <small class="field-error" id="category-error"></small>
+            </div>
+            <div class="control-field">
+              <label for="record-value">Numeric value <span aria-hidden="true">*</span></label>
+              <input id="record-value" name="numericValue" type="number" step="any" required placeholder="e.g. 25.5">
+              <small class="field-error" id="value-error"></small>
+            </div>
+            <div class="control-field">
+              <label for="record-unit">Unit / display value <span aria-hidden="true">*</span></label>
+              <input id="record-unit" name="unit" type="text" required maxlength="40" placeholder="e.g. percent (%)">
+              <small class="field-error" id="unit-error"></small>
+            </div>
+            <div class="control-field">
+              <label for="record-location">Location <span aria-hidden="true">*</span></label>
+              <input id="record-location" name="location" type="text" required maxlength="100" placeholder="e.g. Kirtipur">
+              <small class="field-error" id="location-error"></small>
+            </div>
+          </div>
+          <button class="submit-button" type="submit">Add record</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand" href="#">Waste<span>Wise</span></a>
+      <p>Web Technology (BIT60124) · Assignment 1 · Phoenix College of Management</p>
+      <p class="footer-note">Community data display for learning purposes. Verify original sources before public or policy use.</p>
+    </div>
+  </footer>
+</body>
+</html>
